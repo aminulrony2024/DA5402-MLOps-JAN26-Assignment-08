@@ -1,0 +1,50 @@
+{
+  "engine": "ray",
+  "phase_durations": {
+    "ingestion_sec": 4.99,
+    "cleaning_sec": 304.42,
+    "joining_sec": 193.9,
+    "transformation_sec": 161.89,
+    "writing_sec": 65.6,
+    "elapsed_sec": 730.8
+  },
+  "output_row_count": 72420920,
+  "snapshots": [
+    {
+      "stage": "before_ingest",
+      "cpu_utilization_pct": 3.4,
+      "memory_used_gb": 5.54,
+      "memory_capacity_gb": 16.42
+    },
+    {
+      "stage": "after_ingest",
+      "cpu_utilization_pct": 3.7,
+      "memory_used_gb": 6.1,
+      "memory_capacity_gb": 16.42
+    },
+    {
+      "stage": "after_clean",
+      "cpu_utilization_pct": 9.3,
+      "memory_used_gb": 10.41,
+      "memory_capacity_gb": 16.42
+    },
+    {
+      "stage": "after_join",
+      "cpu_utilization_pct": 11.4,
+      "memory_used_gb": 10.27,
+      "memory_capacity_gb": 16.42
+    },
+    {
+      "stage": "after_udf",
+      "cpu_utilization_pct": 3.2,
+      "memory_used_gb": 10.29,
+      "memory_capacity_gb": 16.42
+    },
+    {
+      "stage": "after_export",
+      "cpu_utilization_pct": 15.3,
+      "memory_used_gb": 10.64,
+      "memory_capacity_gb": 16.42
+    }
+  ]
+}
