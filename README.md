@@ -1,4 +1,4 @@
-# DA5402 Assignment 08 — Ray vs Spark: NYC Taxi Pipeline Benchmark
+# Distributed data processing/performance benchmarking.
 
 
 ## Project Structure
